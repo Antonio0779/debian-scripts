@@ -1,4 +1,3 @@
-# debian-scripts
 # Debian 13 Desktop Installers (Full Auto)
 
 Script di installazione automatica per gli ambienti desktop Budgie e Trinity su **Debian 13 (Trixie)**.
