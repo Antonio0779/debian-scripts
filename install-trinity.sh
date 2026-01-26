@@ -1,5 +1,9 @@
 #!/bin/bash
 
+# Script di installazione Trinity Desktop per Debian 13 Stable
+
+set -e  # Interrompe lo script in caso di errori
+
 # Verifica privilegi di root
 if [[ $EUID -ne 0 ]]; then
    echo "Errore: devi eseguire lo script con sudo o come root." 
