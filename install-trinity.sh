@@ -19,8 +19,8 @@ rm trinity-keyring.deb
 
 # 2. Configurazione dei repository ufficiali
 cat <<EOF > /etc/apt/sources.list.d/trinity.list
-deb http://mirror.ppa.trinitydesktop.org/trinity/deb/trinity-sb trixie main
-deb-src http://mirror.ppa.trinitydesktop.org/trinity/deb/trinity-sb trixie main
+deb http://mirror.ppa.trinitydesktop.org/trinity/deb/trinity-r14.1.x trixie main debs
+deb-src http://mirror.ppa.trinitydesktop.org/trinity/deb/trinity-r14.1.x trixie main debs
 EOF
 
 # 3. Aggiornamento degli indici ed esecuzione installazione
