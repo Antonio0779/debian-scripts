@@ -21,7 +21,7 @@ sudo apt update
 echo "Installazione ambiente desktop principale..."
 sudo apt install -y budgie-desktop-environment 
 
-# 3. Installazione Applet del Pannello 
+# 3. Installazione Applet del Pannello e Window Shuffler
 echo "Installazione applet selezionate..."
 sudo apt install -y \
     budgie-indicator-applet \
@@ -29,15 +29,9 @@ sudo apt install -y \
     budgie-brightness-controller-applet \
     budgie-hotcorners-applet \
     budgie-network-manager-applet 
+    budgie-window-shuffler
 
-# 4. Installazione Window Shuffler e Utility GNOME 
-echo "Installazione componenti di controllo e gestione finestre..."
-sudo apt install -y \
-    budgie-window-shuffler \
-    gnome-menus \
-    gnome-control-center
-
-# 5. Pulizia e Finalizzazione
+# 4. Pulizia e Finalizzazione
 echo "Pulizia pacchetti non necessari..."
 sudo apt autoremove -y
 
