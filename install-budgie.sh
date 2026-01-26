@@ -28,7 +28,7 @@ sudo apt install -y \
     budgie-app-launcher-applet \
     budgie-brightness-controller-applet \
     budgie-hotcorners-applet \
-    budgie-network-manager-applet 
+    budgie-network-manager-applet \
     budgie-window-shuffler
 
 # 4. Pulizia e Finalizzazione
