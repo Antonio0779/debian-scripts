@@ -14,16 +14,16 @@ echo "--- Inizio installazione Budgie Desktop (Debian 13 Stable) ---"
 
 # 1. Aggiornamento dei repository
 echo "Aggiornamento indici pacchetti..."
-sudo apt update
+apt update
 
 # 2. Installazione Ambiente Desktop Core
 # Include automaticamente LightDM e il tema icone Papirus 
 echo "Installazione ambiente desktop principale..."
-sudo apt install -y budgie-desktop-environment 
+apt install -y budgie-desktop-environment 
 
 # 3. Installazione Applet del Pannello e Window Shuffler
 echo "Installazione applet selezionate..."
-sudo apt install -y \
+apt install -y \
     budgie-indicator-applet \
     budgie-app-launcher-applet \
     budgie-brightness-controller-applet \
@@ -33,7 +33,7 @@ sudo apt install -y \
 
 # 4. Pulizia e Finalizzazione
 echo "Pulizia pacchetti non necessari..."
-sudo apt autoremove -y
+apt autoremove -y
 
 echo "--- Installazione Completata con successo! ---"
 echo "Consiglio: Riavvia il sistema per caricare correttamente LightDM e le nuove applet."
