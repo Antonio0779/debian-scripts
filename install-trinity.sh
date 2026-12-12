@@ -25,7 +25,7 @@ EOF
 
 # 3. Aggiornamento degli indici ed esecuzione installazione
 apt update
-apt install -y tde-trinity tde-i18n-it-trinity
+apt install -y tdebase-trinity tde-i18n-it-trinity
 
 echo "--------------------------------------------------------"
 echo "Installazione completata."
