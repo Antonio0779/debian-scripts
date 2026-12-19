@@ -6,7 +6,7 @@ set -e  # Interrompe lo script in caso di errori
 
 # Verifica privilegi di root (tramite sudo)
 if [[ $EUID -ne 0 ]] || [[ -z "$SUDO_USER" ]]; then
-   echo "Errore: devi eseguire lo script con 'sudo ./nome-script.sh' dal tuo utente normale." 
+   echo "Errore: devi eseguire lo script con sudo o come root." 
    exit 1
 fi
 
