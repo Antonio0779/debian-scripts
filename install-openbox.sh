@@ -6,7 +6,7 @@ set -e  # Interrompe lo script in caso di errori
 
 # Verifica privilegi di root (tramite sudo)
 if [[ $EUID -ne 0 ]] || [[ -z "$SUDO_USER" ]]; then
-   echo "Errore: devi eseguire lo script con sudo o come root." 
+   echo "Errore: devi eseguire lo script con 'sudo ./nome-script.sh' dal tuo utente normale." 
    exit 1
 fi
 
@@ -44,7 +44,7 @@ EOF
 chmod +x "$USER_HOME/.config/openbox/autostart"
 
 echo "=== 4. Configurazione di jgmenu (Menu Start) ==="
-sudo -u "$SUDO_USER" jgmenu init --apply-theme=archlabs_1803
+sudo -u "$SUDO_USER" jgmenu_run init --theme=archlabs_1803
 
 echo "=== 5. Configurazione Tint2 con Pulsante Start ==="
 sudo -u "$SUDO_USER" tee "$USER_HOME/.config/tint2/tint2rc" > /dev/null << 'EOF'
